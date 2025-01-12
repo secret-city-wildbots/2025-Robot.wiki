@@ -49,6 +49,10 @@ Additional Components Installed along with the tools listed above. You can see t
 1. [Download 2025 WPILib Installer](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#downloading)
 1. [Run Installer](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#running-the-installer)
 
+After installation you can convert/import your 2024 projects into the 2025 version. Note that doing this import will require some code / libraries to be updated and re-installed. 
+
+3rd party libraries are added differently in 2025. You can read the updated docs [here](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html#rd-party-libraries).
+
 ## Installing Path Planner 2025
 
 ### New or Existing System
