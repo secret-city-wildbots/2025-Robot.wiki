@@ -5,7 +5,7 @@ Below are the instructions for updating the FRC Software used for the _**2025 RE
 * Installing on a new system (nothing installed before)
 * Updating an existing system (previous versions of tools are already installed)
 
-## Installing FRC Game Tools
+## Installing FRC Game Tools 2025
 
 ### New System (Never installed before)
 
@@ -21,3 +21,37 @@ If you are installing these tools on a system where older versions are installed
 1. [Uninstall Older Versions](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html#uninstall-old-versions-recommended)
 1. [Download Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html#download-game-tools)
 1. [Installation](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html#installation)
+
+## Installing WPILib 2025
+
+Update information can be found [here](https://docs.wpilib.org/en/stable/docs/yearly-overview/yearly-changelog.html#new-for-2025).
+
+### New or Existing System
+
+Multiple versions of WPILib can be installed on the same system. The installer will install the following tools:
+
+* _**SmartDashboard**_ (quick use for testing)
+* Shuffleboard
+* RobotBuilder
+* PathWeaver
+* OutlineViewer
+* Glass
+* _**SysId**_ (PID Initial Tunning)
+* _**roboRIOTeamNumberSetter**_ (RoboRIO Team Number Setter)
+* _**DataLogTool**_ (Used with SysId)
+* _**wpical**_ (Calibrating for April Tags)
+* _**AdvantageScope**_ (quick use for graphing / testing swerve / testing controls)
+* Elastic
+
+Additional Components Installed along with the tools listed above. You can see the full list [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#what-is-installed).
+
+1. (Optional) [Uninstall Older WPILib Versions](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#uninstalling)
+1. [Download 2025 WPILib Installer](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#downloading)
+1. [Run Installer](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html#running-the-installer)
+
+## Installing Path Planner 2025
+
+### New or Existing System
+
+You can install new or updated versions of Path Planner following the docs [here](https://pathplanner.dev/home.html).
+
