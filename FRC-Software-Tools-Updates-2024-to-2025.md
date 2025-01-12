@@ -59,7 +59,7 @@ After installation you can convert/import your 2024 projects into the 2025 versi
 
 You can install new or updated versions of Path Planner following the docs [here](https://pathplanner.dev/home.html).
 
-Note: This tool can be used to estimate time of travel:
+Note: This tool can be used to estimate time of travel.
 
 ##### TEST PATH: ~2.35 seconds of travel time
 ![2025_1st_gif](https://github.com/user-attachments/assets/66c85ac5-4362-49bd-84c6-686f6d855953)
