@@ -66,7 +66,7 @@ Note: This tool can be used to estimate time of travel.
 
 ## Installing Phoenix Tuner / REV Client 2025
 
-### Phoenix Tuner:
+### Phoenix Tuner
 
 ### New or Existing System
 
