@@ -63,3 +63,30 @@ Note: This tool can be used to estimate time of travel.
 
 ##### TEST PATH: ~2.35 seconds of travel time
 ![2025_1st_gif](https://github.com/user-attachments/assets/66c85ac5-4362-49bd-84c6-686f6d855953)
+
+## Installing Phoenix Tuner / REV Client 2025
+
+### Phoenix Tuner:
+
+### New or Existing System
+
+You can install new or updated versions of Phoenix Tuner following the docs [here](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/). And here's direct link to their [Microsoft Store](https://apps.microsoft.com/detail/9nvv4pwdw27z?hl=en-US&gl=US) page.
+
+Note: This software can be used to update, configure, analyze, and control your Phoenix devices.
+
+***
+
+### REV Client
+
+### New Systems (Never installed before)
+
+To install REV Hardware Client (RHC) you can visit their [docs](https://docs.revrobotics.com/rev-hardware-client) in order to install the software. 
+
+### Existing System (Older version of software already installed)
+
+Follow the instructions below in order to get the latest version of RHC.
+
+1. Open your REV Hardware Client software by pressing the Windows Key and typing in "REV Hardware Client".
+2. After you open it, find the About tab at the top and open it.
+3. Click "Check for Updates" and if you are able to download the newest version press "Download Update".
+
