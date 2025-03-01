@@ -90,3 +90,29 @@ Follow the instructions below in order to get the latest version of RHC.
 2. After you open it, find the About tab at the top and open it.
 3. Click "Check for Updates" and if you are able to download the newest version press "Download Update".
 
+## Installing Git / TortoiseGit
+### Git
+
+### New Systems (Never installed before)
+
+To install Git you can download [here](https://git-scm.com/downloads/win) in order to get a direct installation of x64 you can click [here](https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/Git-2.48.1-64-bit.exe)
+
+### Existing Systems (Older version of Git, and you need to update)
+
+In order to update Git you want to first open Git Bash, and paste in the command `git clone https://github.com/git/git` and that will update your Git to the latest version
+
+***
+
+### TortoiseGit (optional)
+
+### New Systems (Never installed before) & Existing Systems
+
+To install TortoiseGit you can easily find their download page [here](https://tortoisegit.org/download/) and the direct x64 download [here](https://download.tortoisegit.org/tgit/2.17.0.0/TortoiseGit-2.17.0.2-64bit.msi) it is .msi but its basically the same as an .exe
+
+### Existing Systems (Older version of TortoiseGit, and you need to update)
+
+To update Tortoise get you want to press **Win+R** (hold windows key and R) and enter "TortoiseGitProc.exe" into the dialogue box. When this opens at the bottom left you can check for updates and update to the newest version from there. Or, you can just install TortoiseGit again through the links above and it will automatically  delete your previous installation of TortoiseGit.
+
+
+
+
